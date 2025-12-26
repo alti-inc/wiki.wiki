@@ -8,11 +8,17 @@
 
 ## 3
 
+- [3D Print Service Bureaus](3d-print-service-bureaus)
+- [3D Printing Workflow Software](3d-printing-workflow-software)
+
 ## 4
 
 - [4G and 5G Private Mobile Network Services](4g-and-5g-private-mobile-network-services)
+- [4PLs](4pls)
 
 ## 5
+
+- [5G Enterprise Data Services](5g-enterprise-data-services)
 
 ## 6
 
@@ -24,6 +30,7 @@
 
 ## A
 
+- [A/B Testing Tools](a-b-testing-tools)
 - [A2A Protocol](a2a-protocol)
 - [Access Management](access-management)
 - [accessibility](accessibility)
@@ -34,15 +41,29 @@
 - [Agentic AI](agentic-ai)
 - [AI](AI)
 - [AI Agent](ai-agent)
+- [AI Agent Marketplace for HR](ai-agent-marketplace-for-hr)
+- [AI Agents for Application Developers](ai-agents-for-application-developers)
+- [AI Agents for Marketing](ai-agents-for-marketing)
+- [AI and Data and Analytics DNA Service Providers](ai-and-data-and-analytics-dna-service-providers)
 - [AI Application Development Platforms](ai-application-development-platforms)
 - [AI Applications in IT Service Management](ai-applications-in-it-service-management)
 - [AI Augmented Software Testing Tools](ai-augmented-software-testing-tools)
 - [AI Code Assistants](ai-code-assistants)
+- [AI Dubbing](ai-dubbing)
+- [AI Enabled Interview Intelligence](ai-enabled-interview-intelligence)
+- [AI Enabled Translation Services](ai-enabled-translation-services)
 - [AI Factory](ai-factory)
 - [AI Governance Platforms](ai-governance-platforms)
+- [AI GTM Platforms](ai-gtm-platforms)
 - [AI in CSP Customer and Business Operations](ai-in-csp-customer-and-business-operations)
+- [AI Legal Assistant Software](ai-legal-assistant-software)
 - [AI Networking](ai-networking)
+- [AI Offerings in CSP Network Operations](ai-offerings-in-csp-network-operations)
 - [AI Orchestration](ai-orchestration)
+- [AI Security and Anomaly Detection](ai-security-and-anomaly-detection)
+- [AI Usage Control](ai-usage-control)
+- [AIOps](aiops)
+- [AIOps Platforms](aiops-platforms)
 - [Analytics and Business Intelligence Platforms](analytics-and-business-intelligence-platforms)
 - [API Management](api-management)
 - [Application Security Testing](application-security-testing)
@@ -80,6 +101,7 @@
 
 - [Gartner Hype Cycle](gartner-hype-cycle)
 - [Gartner Magic Quadrant](gartner-magic-quadrant)
+- [Gartner Peer Insights](gartner-peer-insights)
 - [Generative AI](generative-ai)
 - [GraphQL](graphql)
 
