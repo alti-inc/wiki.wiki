@@ -6,7 +6,7 @@ Welcome to the wiki!
 
 ## C
 
-- [CSS](CSS.md)
+- [CSS](https://github.com/alti-inc/wiki/wiki/CSS)
 
 ## D
 
@@ -18,15 +18,15 @@ Welcome to the wiki!
 
 ## H
 
-- [HTML](HTML.md)
+- [HTML](https://github.com/alti-inc/wiki/wiki/HTML)
 
 ## I
 
-- [Internet](Internet.md)
+- [Internet](https://github.com/alti-inc/wiki/wiki/Internet)
 
 ## J
 
-- [JavaScript](JavaScript.md)
+- [JavaScript](https://github.com/alti-inc/wiki/wiki/JavaScript)
 
 ## K
 
