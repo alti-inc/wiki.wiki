@@ -1,4 +1,4 @@
-# Authentication Strategies
+# Authentication Strategy
 
 ## 説明
 
