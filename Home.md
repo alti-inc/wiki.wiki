@@ -67,6 +67,7 @@
 - [Analytics and Business Intelligence Platforms](analytics-and-business-intelligence-platforms)
 - [API Management](api-management)
 - [Application Security Testing](application-security-testing)
+- [ARM in the Cloud](arm-in-the-cloud)
 - [Augmented Data Quality Solutions](augmented-data-quality-solutions)
 - [Authentication Strategy](authentication-strategy)
 
@@ -77,11 +78,14 @@
 ## C
 
 - [CCOE](CCOE)
+- [ClickHouse](clickhouse)
 - [Cloud AI Service](cloud-ai-service)
 - [Cloud Native](cloud-native)
 - [Cloud Resilience](cloud-resilience)
+- [Continuous Compliance](continuous-compliance)
 - [CSS](CSS)
 - [CSS Framework](CSS-framework)
+- [Curated Shared Instructions for Software Teams](curated-shared-instructions-for-software-teams)
 
 ## D
 
@@ -94,6 +98,7 @@
 
 ## F
 
+- [Fastify](fastify)
 - [FinOps](finops)
 - [Formatter](formatter)
 
@@ -125,6 +130,7 @@
 
 ## L
 
+- [LangGraph](langgraph)
 - [Linter](linter)
 - [LLM](LLM)
 - [LLM Platform Service](llm-platform-service)
@@ -143,6 +149,7 @@
 
 ## N
 
+- [Nemo Guardrails](nemo-guardrails)
 - [New On-Premises](new-onpremiss)
 
 ## O
@@ -153,7 +160,10 @@
 - [Performance](performance)
 - [Physical AI](physical-ai)
 - [Platform Engineering](platform-engineering)
+- [pnpm](pnpm)
+- [Pre-commit Hooks](pre-commit-hooks)
 - [PWA](PWA)
+- [Pydantic](pydantic)
 
 ## Q
 
@@ -177,14 +187,18 @@
 ## T
 
 - [Testing](testing)
+- [Thoughtworks Technology Radar](thoughtworks-technology-radar)
 - [Type Checker](type-checker)
 
 ## U
+
+- [Using GenAI to Understand Legacy Codebases](using-genai-to-understand-legacy-codebases)
 
 ## V
 
 - [V2C Migration](v2c-migration)
 - [VCS](VCS)
+- [VLLM](VLLM)
 
 ## W
 
