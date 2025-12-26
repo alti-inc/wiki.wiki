@@ -25,40 +25,74 @@
 ## A
 
 - [A2A Protocol](a2a-protocol)
-- [accessibility](accessibility)
 - [Access Management](access-management)
+- [accessibility](accessibility)
 - [Account-Based Marketing Platforms](account-based-marketing-platforms)
-- [authentication-strategy](authentication-strategy)
+- [Accounts Payable Applications](accounts-payable-applications)
+- [Accounts Receivable Applications](accounts-receivable-applications)
+- [Adaptive Project Management and Reporting](adaptive-project-management-and-reporting)
+- [Agentic AI](agentic-ai)
+- [AI](AI)
+- [AI Agent](ai-agent)
+- [AI Application Development Platforms](ai-application-development-platforms)
+- [AI Applications in IT Service Management](ai-applications-in-it-service-management)
+- [AI Augmented Software Testing Tools](ai-augmented-software-testing-tools)
+- [AI Code Assistants](ai-code-assistants)
+- [AI Factory](ai-factory)
+- [AI Governance Platforms](ai-governance-platforms)
+- [AI in CSP Customer and Business Operations](ai-in-csp-customer-and-business-operations)
+- [AI Networking](ai-networking)
+- [AI Orchestration](ai-orchestration)
+- [Analytics and Business Intelligence Platforms](analytics-and-business-intelligence-platforms)
+- [API Management](api-management)
+- [Application Security Testing](application-security-testing)
+- [Augmented Data Quality Solutions](augmented-data-quality-solutions)
+- [Authentication Strategy](authentication-strategy)
 
 ## B
 
+- [BMAAS](BMAAS)
+
 ## C
 
+- [CCOE](CCOE)
+- [Cloud AI Service](cloud-ai-service)
+- [Cloud Native](cloud-native)
+- [Cloud Resilience](cloud-resilience)
 - [CSS](CSS)
-- [CSS-framework](CSS-framework)
+- [CSS Framework](CSS-framework)
 
 ## D
 
-- [deployment](deployment)
-- [design-system](design-system)
-- [desktop-application](desktop-application)
+- [Deployment](deployment)
+- [Design System](design-system)
+- [Desktop Application](desktop-application)
+- [Distributed Cloud](distributed-cloud)
 
 ## E
 
 ## F
 
-- [formatter](formatter)
+- [FinOps](finops)
+- [Formatter](formatter)
 
 ## G
 
-- [graphql](graphql)
+- [Gartner Hype Cycle](gartner-hype-cycle)
+- [Gartner Magic Quadrant](gartner-magic-quadrant)
+- [Generative AI](generative-ai)
+- [GraphQL](graphql)
 
 ## H
 
 - [HTML](HTML)
+- [Hyper AI Supercomputer](hyper-ai-supercomputer)
 
 ## I
 
+- [IAC](IAC)
+- [ICP](ICP)
+- [Industry AI](industry-ai)
 - [Internet](Internet)
 
 ## J
@@ -69,53 +103,75 @@
 
 ## L
 
-- [linter](linter)
+- [Linter](linter)
+- [LLM](LLM)
+- [LLM Platform Service](llm-platform-service)
+- [LORA](LORA)
 
 ## M
 
-- [mobile application](mobile-application)
-- [module bundler](module-bundler)
+- [M2C Migration](m2c-migration)
+- [Markdown](markdown)
+- [MCP](MCP)
+- [Mermaid.js](mermaid-js)
+- [Mobile Application](mobile-application)
+- [Module Bundler](module-bundler)
+- [Multi-Agent System](multi-agent-system)
+- [Multicloud](multicloud)
 
 ## N
+
+- [New On-Premises](new-onpremiss)
 
 ## O
 
 ## P
 
 - [Package Manager](package-manager)
-- [performance](performance)
+- [Performance](performance)
+- [Physical AI](physical-ai)
+- [Platform Engineering](platform-engineering)
 - [PWA](PWA)
 
 ## Q
 
+- [QCAAS](QCAAS)
+
 ## R
 
+- [RAG](RAG)
+- [Revirtualization](revirtualization)
 - [RHS](RHS)
 - [Roadmap.sh](roadmap-sh)
 
 ## S
 
+- [Service Factory](service-factory)
+- [Sovereign Cloud](sovereign-cloud)
+- [SRE](SRE)
 - [SSG](SSG)
 - [SSR](SSR)
 
 ## T
 
-- [testing](testing)
-- [type-checker](type-checker)
+- [Testing](testing)
+- [Type Checker](type-checker)
 
 ## U
 
 ## V
 
+- [V2C Migration](v2c-migration)
 - [VCS](VCS)
 
 ## W
 
 - [Web API](web-API)
-- [Web application](web-application)
-- [Web component](web-component)
-- [Web framework](web-framework)
-- [web security](web-security)
+- [Web Application](web-application)
+- [Web Component](web-component)
+- [Web Framework](web-framework)
+- [Web Security](web-security)
+- [World Model](world-model)
 
 ## X
 
