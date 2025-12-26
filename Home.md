@@ -1,4 +1,4 @@
-Welcome to the wiki!
+# Welcome to the wiki!
 
 ## A
 
@@ -6,7 +6,7 @@ Welcome to the wiki!
 
 ## C
 
-- [CSS](https://github.com/alti-inc/wiki/wiki/CSS)
+- [CSS](CSS)
 
 ## D
 
@@ -18,15 +18,15 @@ Welcome to the wiki!
 
 ## H
 
-- [HTML](https://github.com/alti-inc/wiki/wiki/HTML)
+- [HTML](HTML)
 
 ## I
 
-- [Internet](https://github.com/alti-inc/wiki/wiki/Internet)
+- [Internet](Internet)
 
 ## J
 
-- [JavaScript](https://github.com/alti-inc/wiki/wiki/JavaScript)
+- [JavaScript](JavaScript)
 
 ## K
 
