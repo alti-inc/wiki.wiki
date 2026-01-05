@@ -1,4 +1,4 @@
-# A/B Testing Tools
+# A/B Testing Tool
 
 ## 説明
 

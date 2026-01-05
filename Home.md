@@ -8,17 +8,17 @@
 
 ## 3
 
-- [3D Print Service Bureaus](3d-print-service-bureaus)
+- [3D Print Service Bureau](3d-print-service-bureau)
 - [3D Printing Workflow Software](3d-printing-workflow-software)
 
 ## 4
 
-- [4G and 5G Private Mobile Network Services](4g-and-5g-private-mobile-network-services)
-- [4PLs](4pls)
+- [4G and 5G Private Mobile Network Service](4g-and-5g-private-mobile-network-service)
+- [4PL](4PL)
 
 ## 5
 
-- [5G Enterprise Data Services](5g-enterprise-data-services)
+- [5G Enterprise Data Service](5g-enterprise-data-service)
 
 ## 6
 
@@ -30,13 +30,12 @@
 
 ## A
 
-- [A/B Testing Tools](a-b-testing-tools)
+- [A/B Testing Tool](a-b-testing-tool)
 - [A2A Protocol](a2a-protocol)
 - [Access Management](access-management)
 - [accessibility](accessibility)
-- [Account-Based Marketing Platforms](account-based-marketing-platforms)
+- [Account-Based Marketing Platform](account-based-marketing-platform)
 - [Accounts Payable Applications](accounts-payable-applications)
-- [Accounts Receivable Applications](accounts-receivable-applications)
 - [Ad Blockers](ad-blockers)
 - [Ad Tech Platforms](ad-tech-platforms)
 - [Adaptive Project Management and Reporting](adaptive-project-management-and-reporting)
@@ -150,6 +149,7 @@
 - [ICP](ICP)
 - [Industry AI](industry-ai)
 - [Internet](Internet)
+- [Invoice to Cash Application](invoice-to-cash-application)
 
 ## J
 

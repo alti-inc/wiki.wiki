@@ -1,4 +1,4 @@
-# 3D Print Service Bureaus
+# 3D Print Service Bureau
 
 ## 説明
 
