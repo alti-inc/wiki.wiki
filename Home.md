@@ -102,6 +102,7 @@
 - [Contact Center as a Service](contact-center-as-a-service)
 - [Continuous Compliance](continuous-compliance)
 - [Contract Life Cycle Management](contract-life-cycle-management)
+- [Corporate Learning Technology](corporate-learning-technology)
 - [Corporate Learning Technologies](corporate-learning-technologies)
 - [CRM Customer Engagement Center](crm-customer-engagement-center)
 - [CSS](CSS)
