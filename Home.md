@@ -69,6 +69,7 @@
 - [AIOps](aiops)
 - [AIOps Platforms](aiops-platforms)
 - [Analytics and Business Intelligence Platforms](analytics-and-business-intelligence-platforms)
+- [Anthropic](anthropic)
 - [API Management](api-management)
 - [App Switcher](app-switcher)
 - [Application Platforms](application-platforms)
@@ -86,6 +87,8 @@
 
 - [Calendars](calendars)
 - [CCOE](CCOE)
+- [ChatGPT](chatgpt)
+- [Claude](claude)
 - [ClickHouse](clickhouse)
 - [Cloud AI Service](cloud-ai-service)
 - [Cloud Database Management Systems](cloud-database-management-systems)
@@ -135,11 +138,15 @@
 - [Gartner Hype Cycle](gartner-hype-cycle)
 - [Gartner Magic Quadrant](gartner-magic-quadrant)
 - [Gartner Peer Insights](gartner-peer-insights)
+- [Gemini](gemini)
+- [Gemma](gemma)
 - [Generative AI](generative-ai)
+- [Google](google)
 - [GraphQL](graphql)
 
 ## H
 
+- [Hardware](hardware)
 - [Hiring Software](hiring-software)
 - [HTML](HTML)
 - [Hyper AI Supercomputer](hyper-ai-supercomputer)
@@ -189,6 +196,9 @@
 
 ## O
 
+- [OpenAI](openai)
+- [Operations](operations)
+
 ## P
 
 - [Package Manager](package-manager)
@@ -199,9 +209,11 @@
 - [Platform Engineering](platform-engineering)
 - [pnpm](pnpm)
 - [Pre-commit Hooks](pre-commit-hooks)
+- [Predictive AI](predictive-ai)
 - [Presentation Software](presentation-software)
 - [Product Demo](product-demo)
 - [Product Hunt](product-hunt)
+- [Programming](programming)
 - [Project Management](project-management)
 - [PWA](PWA)
 - [Pydantic](pydantic)
@@ -223,6 +235,7 @@
 - [Scheduling](scheduling)
 - [Screenshots and Screen Recording](screenshots-and-screen-recording)
 - [Search](search)
+- [Security](security)
 - [Security Software](security-software)
 - [Service Factory](service-factory)
 - [Sovereign Cloud](sovereign-cloud)
@@ -253,6 +266,7 @@
 
 ## W
 
+- [Web](web)
 - [Web API](web-API)
 - [Web Application](web-application)
 - [Web Browsers](web-browsers)
