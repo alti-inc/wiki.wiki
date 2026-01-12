@@ -116,6 +116,8 @@
 ## D
 
 - [Data Center and Cloud Networking](data-center-and-cloud-networking)
+- [Data Integration Tools](data-integration-tools)
+- [Data Science and Machine Learning Platforms](data-science-and-machine-learning-platforms)
 - [Deployment](deployment)
 - [Design System](design-system)
 - [Desktop Application](desktop-application)
